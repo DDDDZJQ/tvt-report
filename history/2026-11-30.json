@@ -3,16 +3,16 @@
   "section_title": "2026-11-30",
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "generated_at": "2026-12-07 06:08:18",
+  "generated_at": "2026-12-10 12:15:50",
   "excel_path": "/workspace/tvt/TVT上课记录.xlsx",
   "metrics": {
     "groups_total": 84,
     "completed": 8,
     "not_completed": 76,
     "completion_rate": 10,
-    "abnormal_total": 40,
-    "long_term_low_total": 40,
-    "unmatched_total": 242,
+    "abnormal_total": 39,
+    "long_term_low_total": 39,
+    "unmatched_total": 248,
     "student_teacher_groups": 84
   },
   "group_cards": [
@@ -710,7 +710,7 @@
       "weekly_non_completed_statuses": [],
       "last_completed": "2026-11-14",
       "recent_28_completed": 1,
-      "recent_35_completed": 1,
+      "recent_35_completed": 2,
       "consecutive_missed_weeks": 3,
       "long_term_level": "low",
       "long_term_reason": "最近一次已上课为 2026-11-14，截至 2026-12-06 已间隔 22 天",
@@ -1515,14 +1515,14 @@
       "weekly_summary": "本期无记录",
       "weekly_completed_dates": [],
       "weekly_non_completed_statuses": [],
-      "last_completed": "2026-11-22",
+      "last_completed": "2026-11-28",
       "recent_28_completed": 1,
       "recent_35_completed": 1,
-      "consecutive_missed_weeks": 2,
-      "long_term_level": "low",
-      "long_term_reason": "最近一次已上课为 2026-11-22，截至 2026-12-06 已间隔 14 天",
+      "consecutive_missed_weeks": 1,
+      "long_term_level": "follow",
+      "long_term_reason": "最近一次已上课为 2026-11-28，上周未见完成课",
       "observe_reason": "",
-      "abnormal_reason": "最近一次已上课为 2026-11-22，截至 2026-12-06 已间隔 14 天",
+      "abnormal_reason": "",
       "match_modes": [
         "exact"
       ],
@@ -1654,7 +1654,7 @@
       "weekly_completed_dates": [],
       "weekly_non_completed_statuses": [],
       "last_completed": "2026-11-29",
-      "recent_28_completed": 3,
+      "recent_28_completed": 2,
       "recent_35_completed": 3,
       "consecutive_missed_weeks": 1,
       "long_term_level": "follow",
@@ -3100,13 +3100,6 @@
       "weekly_summary": "本期无记录"
     },
     {
-      "label": "南丰小学（负责pm：子雯）",
-      "type": "学科辅导",
-      "group": "陈文亮-石霖珈",
-      "reason": "最近一次已上课为 2026-11-22，截至 2026-12-06 已间隔 14 天",
-      "weekly_summary": "本期无记录"
-    },
-    {
       "label": "大爱清尘（负责pm：张继奇点）",
       "type": "学科辅导",
       "group": "吴珏雨-吴宇伦",
@@ -3370,12 +3363,6 @@
       "reason": "最近一次已上课为 2026-05-24，间隔已超过 4 周"
     },
     {
-      "label": "南丰小学（负责pm：子雯）",
-      "type": "学科辅导",
-      "group": "陈文亮-石霖珈",
-      "reason": "最近一次已上课为 2026-11-22，截至 2026-12-06 已间隔 14 天"
-    },
-    {
       "label": "大爱清尘（负责pm：张继奇点）",
       "type": "学科辅导",
       "group": "吴珏雨-吴宇伦",
@@ -3538,5 +3525,5 @@
       "reason": "最近一次已上课为 2026-11-03，截至 2026-12-06 已间隔 33 天"
     }
   ],
-  "unmatched_total": 242
+  "unmatched_total": 248
 }
