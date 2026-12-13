@@ -1,6 +1,6 @@
 {
   "site_title": "TVT 上课情况周报",
-  "updated_at": "2026-12-14 05:05:51",
+  "updated_at": "2026-12-14 06:06:47",
   "latest_section": "2026-12-07",
   "reports": [
     {
@@ -8,16 +8,16 @@
       "section_title": "2026-12-07",
       "week_start": "2026-12-07",
       "week_end": "2026-12-13",
-      "generated_at": "2026-12-14 05:05:51",
+      "generated_at": "2026-12-14 06:06:47",
       "excel_path": "/workspace/tvt/TVT上课记录.xlsx",
       "metrics": {
         "groups_total": 84,
-        "completed": 12,
-        "not_completed": 72,
-        "completion_rate": 14,
-        "abnormal_total": 42,
-        "long_term_low_total": 42,
-        "unmatched_total": 248,
+        "completed": 0,
+        "not_completed": 84,
+        "completion_rate": 0,
+        "abnormal_total": 47,
+        "long_term_low_total": 47,
+        "unmatched_total": 242,
         "student_teacher_groups": 84
       },
       "group_cards": [
@@ -69,31 +69,38 @@
         {
           "label": "大爱清尘（负责pm：张继奇点）",
           "time": "2026-12-07 至 2026-12-13",
-          "completed": 7,
+          "completed": 0,
           "total": 12,
-          "not_completed": 5,
-          "rate": 58,
+          "not_completed": 12,
+          "rate": 0,
           "sections": [
             {
               "type": "学科辅导",
-              "completed": 6,
+              "completed": 0,
               "total": 10,
               "not_completed": [
+                "李思莹-季昕昱（本期无记录）",
                 "李思莹-张家妮（本期无记录）",
+                "冯诗琪-徐翰（本期无记录）",
                 "方文惠-陈雨歌（本期无记录）",
+                "方文惠-张炜喆（本期无记录）",
+                "杜源朝-陈依依（本期无记录）",
+                "杨一凡-吴化育（本期无记录）",
                 "吴珏雨-吴宇伦（本期无记录）",
-                "邢璐瑜-朱智琳（本期无记录）"
+                "邢璐瑜-朱智琳（本期无记录）",
+                "邢璐瑜-沈志远（本期无记录）"
               ],
-              "rate": 60
+              "rate": 0
             },
             {
               "type": "陪伴大使",
-              "completed": 1,
+              "completed": 0,
               "total": 2,
               "not_completed": [
-                "方文惠-李梦南（本期无记录）"
+                "方文惠-李梦南（本期无记录）",
+                "杨一凡-宋慧（本期无记录）"
               ],
-              "rate": 50
+              "rate": 0
             }
           ]
         },
@@ -139,14 +146,14 @@
         {
           "label": "张村小学Plus组（负责pm：熊伟）",
           "time": "2026-12-07 至 2026-12-13",
-          "completed": 1,
+          "completed": 0,
           "total": 18,
-          "not_completed": 17,
-          "rate": 6,
+          "not_completed": 18,
+          "rate": 0,
           "sections": [
             {
               "type": "学科辅导",
-              "completed": 1,
+              "completed": 0,
               "total": 16,
               "not_completed": [
                 "袁婧瑜-张钰晗（本期无记录）",
@@ -156,6 +163,7 @@
                 "崔子成-陈履一（本期无记录）",
                 "杨子墨-张斯贻、张芮彤（本期无记录）",
                 "吴非同-谢子容（本期无记录）",
+                "吴季迅-宋元辰（本期无记录）",
                 "张鹤腾-李云飞（本期无记录）",
                 "霍映麟-罗允睎（本期无记录）",
                 "许雨桐-雷阳（本期无记录）",
@@ -165,7 +173,7 @@
                 "彭博艺-胡书鸣（本期无记录）",
                 "彭博艺-李奕萱（本期无记录）"
               ],
-              "rate": 6
+              "rate": 0
             },
             {
               "type": "陪伴大使",
@@ -219,24 +227,28 @@
         {
           "label": "南丰小学（负责pm：子雯）",
           "time": "2026-12-07 至 2026-12-13",
-          "completed": 4,
+          "completed": 0,
           "total": 11,
-          "not_completed": 7,
-          "rate": 36,
+          "not_completed": 11,
+          "rate": 0,
           "sections": [
             {
               "type": "学科辅导",
-              "completed": 4,
+              "completed": 0,
               "total": 10,
               "not_completed": [
                 "梁钰丽-徐梓媛（本期无记录）",
+                "钱晓盈-徐子萌（本期无记录）",
+                "李钰晴-喻筱轶（本期无记录）",
                 "李钰晴-陈奕多（本期无记录）",
                 "李烨-季昕昱（本期无记录）",
                 "李烨-姜禹辰（本期无记录）",
                 "莫楠-汪品妤（本期无记录）",
+                "莫楠-于牧童（本期无记录）",
+                "陈文亮-石霖珈（本期无记录）",
                 "莫晓彤-丁玥（本期无记录）"
               ],
-              "rate": 40
+              "rate": 0
             },
             {
               "type": "陪伴大使",
@@ -1284,23 +1296,21 @@
             "喻筱轶"
           ],
           "name": "李钰晴-喻筱轶",
-          "weekly_summary": "有已上课记录",
-          "weekly_completed_dates": [
-            "2026-12-12"
-          ],
+          "weekly_summary": "本期无记录",
+          "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-12",
-          "recent_28_completed": 3,
-          "recent_35_completed": 4,
-          "consecutive_missed_weeks": 0,
-          "long_term_level": "ok",
-          "long_term_reason": "",
+          "last_completed": "2026-11-28",
+          "recent_28_completed": 2,
+          "recent_35_completed": 3,
+          "consecutive_missed_weeks": 2,
+          "long_term_level": "low",
+          "long_term_reason": "最近一次已上课为 2026-11-28，截至 2026-12-13 已间隔 15 天",
           "observe_reason": "",
-          "abnormal_reason": "",
+          "abnormal_reason": "最近一次已上课为 2026-11-28，截至 2026-12-13 已间隔 15 天",
           "match_modes": [
             "exact"
           ],
-          "weekly_done": true,
+          "weekly_done": false,
           "is_suspended": false,
           "class_status": "",
           "suspend_reason": "",
@@ -1328,7 +1338,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「李钰晴-陈奕多」的可匹配老师「陈奕多」匹配的记录；实际出现老师：喻筱轶（最近 2026-12-12｜喻筱轶｜已上课｜方程1）；王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「李钰晴-陈奕多」的可匹配老师「陈奕多」匹配的记录；实际出现老师：喻筱轶（最近 2026-11-28｜喻筱轶｜已上课｜整式2）；王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -1412,23 +1422,21 @@
             "于牧童"
           ],
           "name": "莫楠-于牧童",
-          "weekly_summary": "有已上课记录",
-          "weekly_completed_dates": [
-            "2026-12-07"
-          ],
+          "weekly_summary": "本期无记录",
+          "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-07",
-          "recent_28_completed": 3,
-          "recent_35_completed": 3,
-          "consecutive_missed_weeks": 0,
-          "long_term_level": "ok",
-          "long_term_reason": "",
+          "last_completed": "2026-11-30",
+          "recent_28_completed": 2,
+          "recent_35_completed": 2,
+          "consecutive_missed_weeks": 1,
+          "long_term_level": "follow",
+          "long_term_reason": "最近一次已上课为 2026-11-30，上周未见完成课",
           "observe_reason": "",
           "abnormal_reason": "",
           "match_modes": [
             "exact"
           ],
-          "weekly_done": true,
+          "weekly_done": false,
           "is_suspended": false,
           "class_status": "",
           "suspend_reason": "",
@@ -1456,7 +1464,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「莫楠-汪品妤」的可匹配老师「汪品妤」匹配的记录；实际出现老师：于牧童（最近 2026-12-07｜于牧童｜已上课｜G11第一学期Class7）；王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「莫楠-汪品妤」的可匹配老师「汪品妤」匹配的记录；实际出现老师：于牧童（最近 2026-11-30｜于牧童｜已上课｜G11第一学期Class6）；王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -1478,23 +1486,21 @@
             "徐子萌"
           ],
           "name": "钱晓盈-徐子萌",
-          "weekly_summary": "有已上课记录",
-          "weekly_completed_dates": [
-            "2026-12-12"
-          ],
+          "weekly_summary": "本期无记录",
+          "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-12",
-          "recent_28_completed": 3,
-          "recent_35_completed": 4,
-          "consecutive_missed_weeks": 0,
-          "long_term_level": "ok",
-          "long_term_reason": "",
+          "last_completed": "2026-12-05",
+          "recent_28_completed": 2,
+          "recent_35_completed": 3,
+          "consecutive_missed_weeks": 1,
+          "long_term_level": "follow",
+          "long_term_reason": "最近一次已上课为 2026-12-05，上周未见完成课",
           "observe_reason": "",
           "abnormal_reason": "",
           "match_modes": [
             "exact"
           ],
-          "weekly_done": true,
+          "weekly_done": false,
           "is_suspended": false,
           "class_status": "",
           "suspend_reason": "",
@@ -1513,23 +1519,21 @@
             "石霖珈"
           ],
           "name": "陈文亮-石霖珈",
-          "weekly_summary": "有已上课记录",
-          "weekly_completed_dates": [
-            "2026-12-12"
-          ],
+          "weekly_summary": "本期无记录",
+          "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-12",
-          "recent_28_completed": 2,
-          "recent_35_completed": 2,
-          "consecutive_missed_weeks": 0,
-          "long_term_level": "ok",
-          "long_term_reason": "",
+          "last_completed": "2026-11-22",
+          "recent_28_completed": 1,
+          "recent_35_completed": 1,
+          "consecutive_missed_weeks": 3,
+          "long_term_level": "low",
+          "long_term_reason": "最近一次已上课为 2026-11-22，截至 2026-12-13 已间隔 21 天",
           "observe_reason": "",
-          "abnormal_reason": "",
+          "abnormal_reason": "最近一次已上课为 2026-11-22，截至 2026-12-13 已间隔 21 天",
           "match_modes": [
             "exact"
           ],
-          "weekly_done": true,
+          "weekly_done": false,
           "is_suspended": false,
           "class_status": "",
           "suspend_reason": "",
@@ -1584,23 +1588,21 @@
             "金芮西"
           ],
           "name": "冯诗琪-徐翰",
-          "weekly_summary": "有已上课记录",
-          "weekly_completed_dates": [
-            "2026-12-13"
-          ],
+          "weekly_summary": "本期无记录",
+          "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-13",
-          "recent_28_completed": 2,
-          "recent_35_completed": 3,
-          "consecutive_missed_weeks": 0,
-          "long_term_level": "ok",
-          "long_term_reason": "",
+          "last_completed": "2026-11-29",
+          "recent_28_completed": 1,
+          "recent_35_completed": 2,
+          "consecutive_missed_weeks": 2,
+          "long_term_level": "low",
+          "long_term_reason": "最近一次已上课为 2026-11-29，截至 2026-12-13 已间隔 14 天",
           "observe_reason": "",
-          "abnormal_reason": "",
+          "abnormal_reason": "最近一次已上课为 2026-11-29，截至 2026-12-13 已间隔 14 天",
           "match_modes": [
             "exact"
           ],
-          "weekly_done": true,
+          "weekly_done": false,
           "is_suspended": false,
           "class_status": "",
           "suspend_reason": "",
@@ -1655,23 +1657,21 @@
             "张炜喆"
           ],
           "name": "方文惠-张炜喆",
-          "weekly_summary": "有已上课记录",
-          "weekly_completed_dates": [
-            "2026-12-13"
-          ],
+          "weekly_summary": "本期无记录",
+          "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-13",
+          "last_completed": "2026-11-29",
           "recent_28_completed": 3,
           "recent_35_completed": 3,
-          "consecutive_missed_weeks": 0,
-          "long_term_level": "ok",
-          "long_term_reason": "",
+          "consecutive_missed_weeks": 2,
+          "long_term_level": "low",
+          "long_term_reason": "最近一次已上课为 2026-11-29，截至 2026-12-13 已间隔 14 天",
           "observe_reason": "",
-          "abnormal_reason": "",
+          "abnormal_reason": "最近一次已上课为 2026-11-29，截至 2026-12-13 已间隔 14 天",
           "match_modes": [
             "exact"
           ],
-          "weekly_done": true,
+          "weekly_done": false,
           "is_suspended": false,
           "class_status": "",
           "suspend_reason": "",
@@ -1726,23 +1726,21 @@
             "季昕昱"
           ],
           "name": "李思莹-季昕昱",
-          "weekly_summary": "有已上课记录",
-          "weekly_completed_dates": [
-            "2026-12-13"
-          ],
+          "weekly_summary": "本期无记录",
+          "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-13",
-          "recent_28_completed": 3,
-          "recent_35_completed": 4,
-          "consecutive_missed_weeks": 0,
-          "long_term_level": "ok",
-          "long_term_reason": "",
+          "last_completed": "2026-12-05",
+          "recent_28_completed": 2,
+          "recent_35_completed": 3,
+          "consecutive_missed_weeks": 1,
+          "long_term_level": "follow",
+          "long_term_reason": "最近一次已上课为 2026-12-05，上周未见完成课",
           "observe_reason": "",
           "abnormal_reason": "",
           "match_modes": [
             "exact"
           ],
-          "weekly_done": true,
+          "weekly_done": false,
           "is_suspended": false,
           "class_status": "",
           "suspend_reason": "",
@@ -1797,23 +1795,21 @@
             "陈依依"
           ],
           "name": "杜源朝-陈依依",
-          "weekly_summary": "有已上课记录",
-          "weekly_completed_dates": [
-            "2026-12-13"
-          ],
+          "weekly_summary": "本期无记录",
+          "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-13",
-          "recent_28_completed": 3,
-          "recent_35_completed": 4,
-          "consecutive_missed_weeks": 0,
-          "long_term_level": "ok",
-          "long_term_reason": "",
+          "last_completed": "2026-12-05",
+          "recent_28_completed": 2,
+          "recent_35_completed": 3,
+          "consecutive_missed_weeks": 1,
+          "long_term_level": "follow",
+          "long_term_reason": "最近一次已上课为 2026-12-05，上周未见完成课",
           "observe_reason": "",
           "abnormal_reason": "",
           "match_modes": [
             "exact"
           ],
-          "weekly_done": true,
+          "weekly_done": false,
           "is_suspended": false,
           "class_status": "",
           "suspend_reason": "",
@@ -1832,23 +1828,21 @@
             "吴化育"
           ],
           "name": "杨一凡-吴化育",
-          "weekly_summary": "有已上课记录",
-          "weekly_completed_dates": [
-            "2026-12-12"
-          ],
+          "weekly_summary": "本期无记录",
+          "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-12",
-          "recent_28_completed": 2,
-          "recent_35_completed": 2,
-          "consecutive_missed_weeks": 0,
-          "long_term_level": "ok",
-          "long_term_reason": "",
+          "last_completed": "2026-12-05",
+          "recent_28_completed": 1,
+          "recent_35_completed": 1,
+          "consecutive_missed_weeks": 1,
+          "long_term_level": "follow",
+          "long_term_reason": "最近一次已上课为 2026-12-05，上周未见完成课",
           "observe_reason": "",
           "abnormal_reason": "",
           "match_modes": [
             "exact"
           ],
-          "weekly_done": true,
+          "weekly_done": false,
           "is_suspended": false,
           "class_status": "",
           "suspend_reason": "",
@@ -1905,23 +1899,21 @@
             "沈志远"
           ],
           "name": "邢璐瑜-沈志远",
-          "weekly_summary": "有已上课记录",
-          "weekly_completed_dates": [
-            "2026-12-12"
-          ],
+          "weekly_summary": "本期无记录",
+          "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-12",
-          "recent_28_completed": 1,
-          "recent_35_completed": 1,
-          "consecutive_missed_weeks": 0,
-          "long_term_level": "ok",
-          "long_term_reason": "",
+          "last_completed": "2026-10-31",
+          "recent_28_completed": 0,
+          "recent_35_completed": 0,
+          "consecutive_missed_weeks": 6,
+          "long_term_level": "low",
+          "long_term_reason": "最近一次已上课为 2026-10-31，截至 2026-12-13 已间隔 43 天",
           "observe_reason": "",
-          "abnormal_reason": "",
+          "abnormal_reason": "最近一次已上课为 2026-10-31，截至 2026-12-13 已间隔 43 天",
           "match_modes": [
             "exact"
           ],
-          "weekly_done": true,
+          "weekly_done": false,
           "is_suspended": false,
           "class_status": "",
           "suspend_reason": "",
@@ -1973,23 +1965,21 @@
             "宋慧"
           ],
           "name": "杨一凡-宋慧",
-          "weekly_summary": "有已上课记录",
-          "weekly_completed_dates": [
-            "2026-12-12"
-          ],
+          "weekly_summary": "本期无记录",
+          "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-12",
-          "recent_28_completed": 2,
-          "recent_35_completed": 3,
-          "consecutive_missed_weeks": 0,
-          "long_term_level": "ok",
-          "long_term_reason": "",
+          "last_completed": "2026-11-28",
+          "recent_28_completed": 1,
+          "recent_35_completed": 2,
+          "consecutive_missed_weeks": 2,
+          "long_term_level": "follow",
+          "long_term_reason": "最近一次已上课为 2026-11-28，已超过 2 周未见完成课",
           "observe_reason": "",
           "abnormal_reason": "",
           "match_modes": [
             "exact"
           ],
-          "weekly_done": true,
+          "weekly_done": false,
           "is_suspended": false,
           "class_status": "",
           "suspend_reason": "",
@@ -2008,23 +1998,21 @@
             "宋元辰"
           ],
           "name": "吴季迅-宋元辰",
-          "weekly_summary": "有已上课记录",
-          "weekly_completed_dates": [
-            "2026-12-11"
-          ],
+          "weekly_summary": "本期无记录",
+          "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-11",
-          "recent_28_completed": 3,
-          "recent_35_completed": 4,
-          "consecutive_missed_weeks": 0,
-          "long_term_level": "ok",
-          "long_term_reason": "",
+          "last_completed": "2026-12-04",
+          "recent_28_completed": 2,
+          "recent_35_completed": 3,
+          "consecutive_missed_weeks": 1,
+          "long_term_level": "follow",
+          "long_term_reason": "最近一次已上课为 2026-12-04，上周未见完成课",
           "observe_reason": "",
           "abnormal_reason": "",
           "match_modes": [
             "exact"
           ],
-          "weekly_done": true,
+          "weekly_done": false,
           "is_suspended": false,
           "class_status": "",
           "suspend_reason": "",
@@ -3116,10 +3104,38 @@
           "weekly_summary": "本期无记录"
         },
         {
+          "label": "南丰小学（负责pm：子雯）",
+          "type": "学科辅导",
+          "group": "李钰晴-喻筱轶",
+          "reason": "最近一次已上课为 2026-11-28，截至 2026-12-13 已间隔 15 天",
+          "weekly_summary": "本期无记录"
+        },
+        {
+          "label": "南丰小学（负责pm：子雯）",
+          "type": "学科辅导",
+          "group": "陈文亮-石霖珈",
+          "reason": "最近一次已上课为 2026-11-22，截至 2026-12-13 已间隔 21 天",
+          "weekly_summary": "本期无记录"
+        },
+        {
+          "label": "大爱清尘（负责pm：张继奇点）",
+          "type": "学科辅导",
+          "group": "冯诗琪-徐翰",
+          "reason": "最近一次已上课为 2026-11-29，截至 2026-12-13 已间隔 14 天",
+          "weekly_summary": "本期无记录"
+        },
+        {
           "label": "大爱清尘（负责pm：张继奇点）",
           "type": "学科辅导",
           "group": "吴珏雨-吴宇伦",
           "reason": "最近一次已上课为 2026-11-08，截至 2026-12-13 已间隔 35 天",
+          "weekly_summary": "本期无记录"
+        },
+        {
+          "label": "大爱清尘（负责pm：张继奇点）",
+          "type": "学科辅导",
+          "group": "方文惠-张炜喆",
+          "reason": "最近一次已上课为 2026-11-29，截至 2026-12-13 已间隔 14 天",
           "weekly_summary": "本期无记录"
         },
         {
@@ -3134,6 +3150,13 @@
           "type": "学科辅导",
           "group": "李思莹-张家妮",
           "reason": "最近一次已上课为 2026-11-29，截至 2026-12-13 已间隔 14 天",
+          "weekly_summary": "本期无记录"
+        },
+        {
+          "label": "大爱清尘（负责pm：张继奇点）",
+          "type": "学科辅导",
+          "group": "邢璐瑜-沈志远",
+          "reason": "最近一次已上课为 2026-10-31，截至 2026-12-13 已间隔 43 天",
           "weekly_summary": "本期无记录"
         },
         {
@@ -3399,10 +3422,34 @@
           "reason": "最近一次已上课为 2026-11-28，截至 2026-12-13 已间隔 15 天"
         },
         {
+          "label": "南丰小学（负责pm：子雯）",
+          "type": "学科辅导",
+          "group": "李钰晴-喻筱轶",
+          "reason": "最近一次已上课为 2026-11-28，截至 2026-12-13 已间隔 15 天"
+        },
+        {
+          "label": "南丰小学（负责pm：子雯）",
+          "type": "学科辅导",
+          "group": "陈文亮-石霖珈",
+          "reason": "最近一次已上课为 2026-11-22，截至 2026-12-13 已间隔 21 天"
+        },
+        {
+          "label": "大爱清尘（负责pm：张继奇点）",
+          "type": "学科辅导",
+          "group": "冯诗琪-徐翰",
+          "reason": "最近一次已上课为 2026-11-29，截至 2026-12-13 已间隔 14 天"
+        },
+        {
           "label": "大爱清尘（负责pm：张继奇点）",
           "type": "学科辅导",
           "group": "吴珏雨-吴宇伦",
           "reason": "最近一次已上课为 2026-11-08，截至 2026-12-13 已间隔 35 天"
+        },
+        {
+          "label": "大爱清尘（负责pm：张继奇点）",
+          "type": "学科辅导",
+          "group": "方文惠-张炜喆",
+          "reason": "最近一次已上课为 2026-11-29，截至 2026-12-13 已间隔 14 天"
         },
         {
           "label": "大爱清尘（负责pm：张继奇点）",
@@ -3415,6 +3462,12 @@
           "type": "学科辅导",
           "group": "李思莹-张家妮",
           "reason": "最近一次已上课为 2026-11-29，截至 2026-12-13 已间隔 14 天"
+        },
+        {
+          "label": "大爱清尘（负责pm：张继奇点）",
+          "type": "学科辅导",
+          "group": "邢璐瑜-沈志远",
+          "reason": "最近一次已上课为 2026-10-31，截至 2026-12-13 已间隔 43 天"
         },
         {
           "label": "大爱清尘（负责pm：张继奇点）",
@@ -3573,23 +3626,23 @@
           "reason": "最近一次已上课为 2026-11-03，截至 2026-12-13 已间隔 40 天"
         }
       ],
-      "unmatched_total": 248
+      "unmatched_total": 242
     },
     {
       "title": "TVT 上课情况周报",
       "section_title": "2026-11-30",
       "week_start": "2026-11-30",
       "week_end": "2026-12-06",
-      "generated_at": "2026-12-10 12:15:50",
+      "generated_at": "2026-12-07 06:08:18",
       "excel_path": "/workspace/tvt/TVT上课记录.xlsx",
       "metrics": {
         "groups_total": 84,
         "completed": 8,
         "not_completed": 76,
         "completion_rate": 10,
-        "abnormal_total": 39,
-        "long_term_low_total": 39,
-        "unmatched_total": 248,
+        "abnormal_total": 40,
+        "long_term_low_total": 40,
+        "unmatched_total": 242,
         "student_teacher_groups": 84
       },
       "group_cards": [
@@ -4287,7 +4340,7 @@
           "weekly_non_completed_statuses": [],
           "last_completed": "2026-11-14",
           "recent_28_completed": 1,
-          "recent_35_completed": 2,
+          "recent_35_completed": 1,
           "consecutive_missed_weeks": 3,
           "long_term_level": "low",
           "long_term_reason": "最近一次已上课为 2026-11-14，截至 2026-12-06 已间隔 22 天",
@@ -5092,14 +5145,14 @@
           "weekly_summary": "本期无记录",
           "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-11-28",
+          "last_completed": "2026-11-22",
           "recent_28_completed": 1,
           "recent_35_completed": 1,
-          "consecutive_missed_weeks": 1,
-          "long_term_level": "follow",
-          "long_term_reason": "最近一次已上课为 2026-11-28，上周未见完成课",
+          "consecutive_missed_weeks": 2,
+          "long_term_level": "low",
+          "long_term_reason": "最近一次已上课为 2026-11-22，截至 2026-12-06 已间隔 14 天",
           "observe_reason": "",
-          "abnormal_reason": "",
+          "abnormal_reason": "最近一次已上课为 2026-11-22，截至 2026-12-06 已间隔 14 天",
           "match_modes": [
             "exact"
           ],
@@ -5231,7 +5284,7 @@
           "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
           "last_completed": "2026-11-29",
-          "recent_28_completed": 2,
+          "recent_28_completed": 3,
           "recent_35_completed": 3,
           "consecutive_missed_weeks": 1,
           "long_term_level": "follow",
@@ -6677,6 +6730,13 @@
           "weekly_summary": "本期无记录"
         },
         {
+          "label": "南丰小学（负责pm：子雯）",
+          "type": "学科辅导",
+          "group": "陈文亮-石霖珈",
+          "reason": "最近一次已上课为 2026-11-22，截至 2026-12-06 已间隔 14 天",
+          "weekly_summary": "本期无记录"
+        },
+        {
           "label": "大爱清尘（负责pm：张继奇点）",
           "type": "学科辅导",
           "group": "吴珏雨-吴宇伦",
@@ -6940,6 +7000,12 @@
           "reason": "最近一次已上课为 2026-05-24，间隔已超过 4 周"
         },
         {
+          "label": "南丰小学（负责pm：子雯）",
+          "type": "学科辅导",
+          "group": "陈文亮-石霖珈",
+          "reason": "最近一次已上课为 2026-11-22，截至 2026-12-06 已间隔 14 天"
+        },
+        {
           "label": "大爱清尘（负责pm：张继奇点）",
           "type": "学科辅导",
           "group": "吴珏雨-吴宇伦",
@@ -7102,23 +7168,23 @@
           "reason": "最近一次已上课为 2026-11-03，截至 2026-12-06 已间隔 33 天"
         }
       ],
-      "unmatched_total": 248
+      "unmatched_total": 242
     },
     {
       "title": "TVT 上课情况周报",
       "section_title": "2026-11-23",
       "week_start": "2026-11-23",
       "week_end": "2026-11-29",
-      "generated_at": "2026-12-10 12:15:32",
+      "generated_at": "2026-11-30 06:07:53",
       "excel_path": "/workspace/tvt/TVT上课记录.xlsx",
       "metrics": {
         "groups_total": 84,
-        "completed": 11,
-        "not_completed": 73,
-        "completion_rate": 13,
+        "completed": 10,
+        "not_completed": 74,
+        "completion_rate": 12,
         "abnormal_total": 40,
         "long_term_low_total": 40,
-        "unmatched_total": 248,
+        "unmatched_total": 239,
         "student_teacher_groups": 84
       },
       "group_cards": [
@@ -7322,23 +7388,24 @@
         {
           "label": "南丰小学（负责pm：子雯）",
           "time": "2026-11-23 至 2026-11-29",
-          "completed": 5,
+          "completed": 4,
           "total": 11,
-          "not_completed": 6,
-          "rate": 45,
+          "not_completed": 7,
+          "rate": 36,
           "sections": [
             {
               "type": "学科辅导",
-              "completed": 5,
+              "completed": 4,
               "total": 10,
               "not_completed": [
                 "梁钰丽-徐梓媛（本期无记录）",
                 "李钰晴-陈奕多（本期无记录）",
                 "莫楠-汪品妤（本期无记录）",
                 "莫楠-于牧童（本期无记录）",
+                "陈文亮-石霖珈（本期无记录）",
                 "莫晓彤-丁玥（本期无记录）"
               ],
-              "rate": 50
+              "rate": 40
             },
             {
               "type": "陪伴大使",
@@ -7812,8 +7879,8 @@
           "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
           "last_completed": "2026-11-14",
-          "recent_28_completed": 2,
-          "recent_35_completed": 2,
+          "recent_28_completed": 1,
+          "recent_35_completed": 1,
           "consecutive_missed_weeks": 2,
           "long_term_level": "low",
           "long_term_reason": "最近一次已上课为 2026-11-14，截至 2026-11-29 已间隔 15 天",
@@ -8360,7 +8427,7 @@
             "2026-11-29"
           ],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-06",
+          "last_completed": "2026-11-29",
           "recent_28_completed": 3,
           "recent_35_completed": 3,
           "consecutive_missed_weeks": 0,
@@ -8521,12 +8588,12 @@
           "weekly_summary": "本期无记录",
           "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-11-30",
+          "last_completed": "2026-11-16",
           "recent_28_completed": 2,
           "recent_35_completed": 2,
           "consecutive_missed_weeks": 1,
           "long_term_level": "follow",
-          "long_term_reason": "最近一次已上课为 2026-11-30，上周未见完成课",
+          "long_term_reason": "最近一次已上课为 2026-11-16，上周未见完成课",
           "observe_reason": "",
           "abnormal_reason": "",
           "match_modes": [
@@ -8560,7 +8627,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「莫楠-汪品妤」的可匹配老师「汪品妤」匹配的记录；实际出现老师：于牧童（最近 2026-11-30｜于牧童｜已上课｜G11第一学期Class6）；王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「莫楠-汪品妤」的可匹配老师「汪品妤」匹配的记录；实际出现老师：于牧童（最近 2026-11-16｜于牧童｜已上课｜G11Semester2class5）；王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -8587,7 +8654,7 @@
             "2026-11-28"
           ],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-05",
+          "last_completed": "2026-11-28",
           "recent_28_completed": 4,
           "recent_35_completed": 5,
           "consecutive_missed_weeks": 0,
@@ -8617,23 +8684,21 @@
             "石霖珈"
           ],
           "name": "陈文亮-石霖珈",
-          "weekly_summary": "有已上课记录",
-          "weekly_completed_dates": [
-            "2026-11-28"
-          ],
+          "weekly_summary": "本期无记录",
+          "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-11-28",
+          "last_completed": "2026-11-22",
           "recent_28_completed": 1,
           "recent_35_completed": 1,
-          "consecutive_missed_weeks": 0,
-          "long_term_level": "ok",
-          "long_term_reason": "",
+          "consecutive_missed_weeks": 1,
+          "long_term_level": "follow",
+          "long_term_reason": "最近一次已上课为 2026-11-22，上周未见完成课",
           "observe_reason": "",
           "abnormal_reason": "",
           "match_modes": [
             "exact"
           ],
-          "weekly_done": true,
+          "weekly_done": false,
           "is_suspended": false,
           "class_status": "",
           "suspend_reason": "",
@@ -8835,12 +8900,12 @@
           "weekly_summary": "本期无记录",
           "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-05",
+          "last_completed": "2026-11-21",
           "recent_28_completed": 2,
           "recent_35_completed": 3,
           "consecutive_missed_weeks": 1,
           "long_term_level": "follow",
-          "long_term_reason": "最近一次已上课为 2026-12-05，上周未见完成课",
+          "long_term_reason": "最近一次已上课为 2026-11-21，上周未见完成课",
           "observe_reason": "",
           "abnormal_reason": "",
           "match_modes": [
@@ -8906,12 +8971,12 @@
           "weekly_summary": "本期无记录",
           "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-05",
+          "last_completed": "2026-11-22",
           "recent_28_completed": 2,
           "recent_35_completed": 3,
           "consecutive_missed_weeks": 1,
           "long_term_level": "follow",
-          "long_term_reason": "最近一次已上课为 2026-12-05，上周未见完成课",
+          "long_term_reason": "最近一次已上课为 2026-11-22，上周未见完成课",
           "observe_reason": "",
           "abnormal_reason": "",
           "match_modes": [
@@ -8939,14 +9004,14 @@
           "weekly_summary": "本期无记录",
           "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-05",
+          "last_completed": "2026-10-31",
           "recent_28_completed": 0,
           "recent_35_completed": 1,
           "consecutive_missed_weeks": 4,
           "long_term_level": "low",
-          "long_term_reason": "最近一次已上课为 2026-12-05，截至 2026-11-29 已间隔 -6 天",
+          "long_term_reason": "最近一次已上课为 2026-10-31，截至 2026-11-29 已间隔 29 天",
           "observe_reason": "",
-          "abnormal_reason": "最近一次已上课为 2026-12-05，截至 2026-11-29 已间隔 -6 天",
+          "abnormal_reason": "最近一次已上课为 2026-10-31，截至 2026-11-29 已间隔 29 天",
           "match_modes": [
             "exact"
           ],
@@ -8977,14 +9042,14 @@
           "weekly_summary": "本期无记录",
           "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-06",
+          "last_completed": "2026-11-08",
           "recent_28_completed": 1,
           "recent_35_completed": 1,
           "consecutive_missed_weeks": 3,
           "long_term_level": "low",
-          "long_term_reason": "最近一次已上课为 2026-12-06，截至 2026-11-29 已间隔 -7 天",
+          "long_term_reason": "最近一次已上课为 2026-11-08，截至 2026-11-29 已间隔 21 天",
           "observe_reason": "",
-          "abnormal_reason": "最近一次已上课为 2026-12-06，截至 2026-11-29 已间隔 -7 天",
+          "abnormal_reason": "最近一次已上课为 2026-11-08，截至 2026-11-29 已间隔 21 天",
           "match_modes": [
             "exact"
           ],
@@ -9111,12 +9176,12 @@
           "weekly_summary": "本期无记录",
           "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-04",
+          "last_completed": "2026-11-22",
           "recent_28_completed": 3,
           "recent_35_completed": 4,
           "consecutive_missed_weeks": 1,
           "long_term_level": "follow",
-          "long_term_reason": "最近一次已上课为 2026-12-04，上周未见完成课",
+          "long_term_reason": "最近一次已上课为 2026-11-22，上周未见完成课",
           "observe_reason": "",
           "abnormal_reason": "",
           "match_modes": [
@@ -10219,14 +10284,14 @@
           "label": "大爱清尘（负责pm：张继奇点）",
           "type": "学科辅导",
           "group": "杨一凡-吴化育",
-          "reason": "最近一次已上课为 2026-12-05，截至 2026-11-29 已间隔 -6 天",
+          "reason": "最近一次已上课为 2026-10-31，截至 2026-11-29 已间隔 29 天",
           "weekly_summary": "本期无记录"
         },
         {
           "label": "大爱清尘（负责pm：张继奇点）",
           "type": "学科辅导",
           "group": "邢璐瑜-朱智琳",
-          "reason": "最近一次已上课为 2026-12-06，截至 2026-11-29 已间隔 -7 天",
+          "reason": "最近一次已上课为 2026-11-08，截至 2026-11-29 已间隔 21 天",
           "weekly_summary": "本期无记录"
         },
         {
@@ -10488,13 +10553,13 @@
           "label": "大爱清尘（负责pm：张继奇点）",
           "type": "学科辅导",
           "group": "杨一凡-吴化育",
-          "reason": "最近一次已上课为 2026-12-05，截至 2026-11-29 已间隔 -6 天"
+          "reason": "最近一次已上课为 2026-10-31，截至 2026-11-29 已间隔 29 天"
         },
         {
           "label": "大爱清尘（负责pm：张继奇点）",
           "type": "学科辅导",
           "group": "邢璐瑜-朱智琳",
-          "reason": "最近一次已上课为 2026-12-06，截至 2026-11-29 已间隔 -7 天"
+          "reason": "最近一次已上课为 2026-11-08，截至 2026-11-29 已间隔 21 天"
         },
         {
           "label": "大爱清尘（负责pm：张继奇点）",
@@ -10647,23 +10712,23 @@
           "reason": "最近一次已上课为 2026-11-03，截至 2026-11-29 已间隔 26 天"
         }
       ],
-      "unmatched_total": 248
+      "unmatched_total": 239
     },
     {
       "title": "TVT 上课情况周报",
       "section_title": "2026-11-16",
       "week_start": "2026-11-16",
       "week_end": "2026-11-22",
-      "generated_at": "2026-12-10 12:15:17",
+      "generated_at": "2026-11-23 06:07:26",
       "excel_path": "/workspace/tvt/TVT上课记录.xlsx",
       "metrics": {
         "groups_total": 84,
         "completed": 10,
         "not_completed": 74,
         "completion_rate": 12,
-        "abnormal_total": 40,
-        "long_term_low_total": 40,
-        "unmatched_total": 248,
+        "abnormal_total": 39,
+        "long_term_low_total": 39,
+        "unmatched_total": 238,
         "student_teacher_groups": 84
       },
       "group_cards": [
@@ -10881,7 +10946,7 @@
                 "钱晓盈-徐子萌（本期无记录）",
                 "李钰晴-陈奕多（本期无记录）",
                 "莫楠-汪品妤（本期无记录）",
-                "陈文亮-石霖珈（本期无记录）",
+                "陈文亮-石霖珈（有记录但未完成（已预约腾讯会议））",
                 "莫晓彤-丁玥（本期无记录）"
               ],
               "rate": 40
@@ -11358,8 +11423,8 @@
           "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
           "last_completed": "2026-11-14",
-          "recent_28_completed": 2,
-          "recent_35_completed": 3,
+          "recent_28_completed": 1,
+          "recent_35_completed": 2,
           "consecutive_missed_weeks": 1,
           "long_term_level": "follow",
           "long_term_reason": "最近一次已上课为 2026-11-14，上周未见完成课",
@@ -11871,7 +11936,7 @@
             "2026-11-21"
           ],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-11-28",
+          "last_completed": "2026-11-21",
           "recent_28_completed": 1,
           "recent_35_completed": 1,
           "consecutive_missed_weeks": 0,
@@ -11906,7 +11971,7 @@
             "2026-11-22"
           ],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-06",
+          "last_completed": "2026-11-22",
           "recent_28_completed": 2,
           "recent_35_completed": 2,
           "consecutive_missed_weeks": 0,
@@ -11941,7 +12006,7 @@
             "2026-11-21"
           ],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-11-28",
+          "last_completed": "2026-11-21",
           "recent_28_completed": 4,
           "recent_35_completed": 4,
           "consecutive_missed_weeks": 0,
@@ -11980,7 +12045,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「李钰晴-陈奕多」的可匹配老师「陈奕多」匹配的记录；实际出现老师：喻筱轶（最近 2026-11-28｜喻筱轶｜已上课｜整式2）；王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「李钰晴-陈奕多」的可匹配老师「陈奕多」匹配的记录；实际出现老师：喻筱轶（最近 2026-11-21｜喻筱轶｜已上课｜整式1）；王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -12069,7 +12134,7 @@
             "2026-11-16"
           ],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-11-30",
+          "last_completed": "2026-11-16",
           "recent_28_completed": 2,
           "recent_35_completed": 2,
           "consecutive_missed_weeks": 0,
@@ -12108,7 +12173,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「莫楠-汪品妤」的可匹配老师「汪品妤」匹配的记录；实际出现老师：于牧童（最近 2026-11-30｜于牧童｜已上课｜G11第一学期Class6）；王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「莫楠-汪品妤」的可匹配老师「汪品妤」匹配的记录；实际出现老师：于牧童（最近 2026-11-16｜于牧童｜已上课｜G11Semester2class5）；王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -12133,12 +12198,12 @@
           "weekly_summary": "本期无记录",
           "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-05",
+          "last_completed": "2026-11-14",
           "recent_28_completed": 4,
           "recent_35_completed": 4,
           "consecutive_missed_weeks": 1,
           "long_term_level": "follow",
-          "long_term_reason": "最近一次已上课为 2026-12-05，上周未见完成课",
+          "long_term_reason": "最近一次已上课为 2026-11-14，上周未见完成课",
           "observe_reason": "",
           "abnormal_reason": "",
           "match_modes": [
@@ -12163,17 +12228,19 @@
             "石霖珈"
           ],
           "name": "陈文亮-石霖珈",
-          "weekly_summary": "本期无记录",
+          "weekly_summary": "有记录但未完成（已预约腾讯会议）",
           "weekly_completed_dates": [],
-          "weekly_non_completed_statuses": [],
-          "last_completed": "2026-11-28",
+          "weekly_non_completed_statuses": [
+            "已预约腾讯会议"
+          ],
+          "last_completed": "",
           "recent_28_completed": 0,
           "recent_35_completed": 0,
           "consecutive_missed_weeks": 7,
-          "long_term_level": "low",
-          "long_term_reason": "最近一次已上课为 2026-11-28，截至 2026-11-22 已间隔 -6 天",
-          "observe_reason": "",
-          "abnormal_reason": "最近一次已上课为 2026-11-28，截至 2026-11-22 已间隔 -6 天",
+          "long_term_level": "follow",
+          "long_term_reason": "当前窗口暂无已上课记录，但本统计期有未闭环流程（已预约腾讯会议）",
+          "observe_reason": "Excel 中有该上课组合的老师匹配记录，但状态均不是「已上课」；最近记录：2026-11-22｜石霖珈｜已预约腾讯会议｜陈文亮第一堂课。请确认反馈/录制流程是否已闭环，或是否需要更新当前状态。",
+          "abnormal_reason": "",
           "match_modes": [
             "exact"
           ],
@@ -12235,12 +12302,12 @@
           "weekly_summary": "本期无记录",
           "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-11-29",
+          "last_completed": "2026-11-15",
           "recent_28_completed": 2,
           "recent_35_completed": 3,
           "consecutive_missed_weeks": 1,
           "long_term_level": "follow",
-          "long_term_reason": "最近一次已上课为 2026-11-29，上周未见完成课",
+          "long_term_reason": "最近一次已上课为 2026-11-15，上周未见完成课",
           "observe_reason": "",
           "abnormal_reason": "",
           "match_modes": [
@@ -12303,10 +12370,11 @@
           "name": "方文惠-张炜喆",
           "weekly_summary": "有已上课记录",
           "weekly_completed_dates": [
+            "2026-11-18",
             "2026-11-21"
           ],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-11-29",
+          "last_completed": "2026-11-21",
           "recent_28_completed": 3,
           "recent_35_completed": 4,
           "consecutive_missed_weeks": 0,
@@ -12344,7 +12412,7 @@
             "2026-11-21"
           ],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-11-28",
+          "last_completed": "2026-11-21",
           "recent_28_completed": 4,
           "recent_35_completed": 5,
           "consecutive_missed_weeks": 0,
@@ -12379,7 +12447,7 @@
             "2026-11-21"
           ],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-05",
+          "last_completed": "2026-11-21",
           "recent_28_completed": 3,
           "recent_35_completed": 4,
           "consecutive_missed_weeks": 0,
@@ -12417,7 +12485,7 @@
             "2026-11-21"
           ],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-11-29",
+          "last_completed": "2026-11-21",
           "recent_28_completed": 3,
           "recent_35_completed": 4,
           "consecutive_missed_weeks": 0,
@@ -12452,7 +12520,7 @@
             "2026-11-22"
           ],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-05",
+          "last_completed": "2026-11-22",
           "recent_28_completed": 3,
           "recent_35_completed": 4,
           "consecutive_missed_weeks": 0,
@@ -12485,14 +12553,14 @@
           "weekly_summary": "本期无记录",
           "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-05",
+          "last_completed": "2026-10-31",
           "recent_28_completed": 1,
           "recent_35_completed": 2,
           "consecutive_missed_weeks": 3,
           "long_term_level": "low",
-          "long_term_reason": "最近一次已上课为 2026-12-05，截至 2026-11-22 已间隔 -13 天",
+          "long_term_reason": "最近一次已上课为 2026-10-31，截至 2026-11-22 已间隔 22 天",
           "observe_reason": "",
-          "abnormal_reason": "最近一次已上课为 2026-12-05，截至 2026-11-22 已间隔 -13 天",
+          "abnormal_reason": "最近一次已上课为 2026-10-31，截至 2026-11-22 已间隔 22 天",
           "match_modes": [
             "exact"
           ],
@@ -12523,14 +12591,14 @@
           "weekly_summary": "本期无记录",
           "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-06",
+          "last_completed": "2026-11-08",
           "recent_28_completed": 1,
           "recent_35_completed": 2,
           "consecutive_missed_weeks": 2,
           "long_term_level": "low",
-          "long_term_reason": "最近一次已上课为 2026-12-06，截至 2026-11-22 已间隔 -14 天",
+          "long_term_reason": "最近一次已上课为 2026-11-08，截至 2026-11-22 已间隔 14 天",
           "observe_reason": "",
-          "abnormal_reason": "最近一次已上课为 2026-12-06，截至 2026-11-22 已间隔 -14 天",
+          "abnormal_reason": "最近一次已上课为 2026-11-08，截至 2026-11-22 已间隔 14 天",
           "match_modes": [
             "exact"
           ],
@@ -12622,7 +12690,7 @@
           "weekly_summary": "本期无记录",
           "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-11-28",
+          "last_completed": "2026-11-14",
           "recent_28_completed": 2,
           "recent_35_completed": 2,
           "consecutive_missed_weeks": 1,
@@ -12657,7 +12725,7 @@
             "2026-11-22"
           ],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-12-04",
+          "last_completed": "2026-11-22",
           "recent_28_completed": 4,
           "recent_35_completed": 5,
           "consecutive_missed_weeks": 0,
@@ -12723,12 +12791,12 @@
           "weekly_summary": "本期无记录",
           "weekly_completed_dates": [],
           "weekly_non_completed_statuses": [],
-          "last_completed": "2026-11-29",
+          "last_completed": "2026-11-15",
           "recent_28_completed": 3,
           "recent_35_completed": 3,
           "consecutive_missed_weeks": 1,
           "long_term_level": "follow",
-          "long_term_reason": "最近一次已上课为 2026-11-29，上周未见完成课",
+          "long_term_reason": "最近一次已上课为 2026-11-15，上周未见完成课",
           "observe_reason": "",
           "abnormal_reason": "",
           "match_modes": [
@@ -13746,13 +13814,6 @@
           "weekly_summary": "本期无记录"
         },
         {
-          "label": "南丰小学（负责pm：子雯）",
-          "type": "学科辅导",
-          "group": "陈文亮-石霖珈",
-          "reason": "最近一次已上课为 2026-11-28，截至 2026-11-22 已间隔 -6 天",
-          "weekly_summary": "本期无记录"
-        },
-        {
           "label": "大爱清尘（负责pm：张继奇点）",
           "type": "学科辅导",
           "group": "吴珏雨-吴宇伦",
@@ -13763,14 +13824,14 @@
           "label": "大爱清尘（负责pm：张继奇点）",
           "type": "学科辅导",
           "group": "杨一凡-吴化育",
-          "reason": "最近一次已上课为 2026-12-05，截至 2026-11-22 已间隔 -13 天",
+          "reason": "最近一次已上课为 2026-10-31，截至 2026-11-22 已间隔 22 天",
           "weekly_summary": "本期无记录"
         },
         {
           "label": "大爱清尘（负责pm：张继奇点）",
           "type": "学科辅导",
           "group": "邢璐瑜-朱智琳",
-          "reason": "最近一次已上课为 2026-12-06，截至 2026-11-22 已间隔 -14 天",
+          "reason": "最近一次已上课为 2026-11-08，截至 2026-11-22 已间隔 14 天",
           "weekly_summary": "本期无记录"
         },
         {
@@ -14017,12 +14078,6 @@
           "reason": "最近一次已上课为 2026-05-24，间隔已超过 4 周"
         },
         {
-          "label": "南丰小学（负责pm：子雯）",
-          "type": "学科辅导",
-          "group": "陈文亮-石霖珈",
-          "reason": "最近一次已上课为 2026-11-28，截至 2026-11-22 已间隔 -6 天"
-        },
-        {
           "label": "大爱清尘（负责pm：张继奇点）",
           "type": "学科辅导",
           "group": "吴珏雨-吴宇伦",
@@ -14032,13 +14087,13 @@
           "label": "大爱清尘（负责pm：张继奇点）",
           "type": "学科辅导",
           "group": "杨一凡-吴化育",
-          "reason": "最近一次已上课为 2026-12-05，截至 2026-11-22 已间隔 -13 天"
+          "reason": "最近一次已上课为 2026-10-31，截至 2026-11-22 已间隔 22 天"
         },
         {
           "label": "大爱清尘（负责pm：张继奇点）",
           "type": "学科辅导",
           "group": "邢璐瑜-朱智琳",
-          "reason": "最近一次已上课为 2026-12-06，截至 2026-11-22 已间隔 -14 天"
+          "reason": "最近一次已上课为 2026-11-08，截至 2026-11-22 已间隔 14 天"
         },
         {
           "label": "大爱清尘（负责pm：张继奇点）",
@@ -14191,14 +14246,14 @@
           "reason": "最近一次已上课为 2026-11-03，截至 2026-11-22 已间隔 19 天"
         }
       ],
-      "unmatched_total": 248
+      "unmatched_total": 238
     },
     {
       "title": "TVT 上课情况周报",
       "section_title": "2026-11-09",
       "week_start": "2026-11-09",
       "week_end": "2026-11-15",
-      "generated_at": "2026-11-19 13:44:28",
+      "generated_at": "2026-11-16 06:09:08",
       "excel_path": "/workspace/tvt/TVT上课记录.xlsx",
       "metrics": {
         "groups_total": 84,
@@ -14207,7 +14262,7 @@
         "completion_rate": 14,
         "abnormal_total": 35,
         "long_term_low_total": 35,
-        "unmatched_total": 237,
+        "unmatched_total": 235,
         "student_teacher_groups": 84
       },
       "group_cards": [
@@ -14902,8 +14957,8 @@
           ],
           "weekly_non_completed_statuses": [],
           "last_completed": "2026-11-14",
-          "recent_28_completed": 3,
-          "recent_35_completed": 4,
+          "recent_28_completed": 2,
+          "recent_35_completed": 3,
           "consecutive_missed_weeks": 0,
           "long_term_level": "ok",
           "long_term_reason": "",
@@ -17668,14 +17723,14 @@
           "reason": "最近一次已上课为 2026-05-16，截至 2026-11-15 已间隔 183 天"
         }
       ],
-      "unmatched_total": 237
+      "unmatched_total": 235
     },
     {
       "title": "TVT 上课情况周报",
       "section_title": "2026-11-02",
       "week_start": "2026-11-02",
       "week_end": "2026-11-08",
-      "generated_at": "2026-11-09 05:05:11",
+      "generated_at": "2026-11-09 06:09:56",
       "excel_path": "/workspace/tvt/TVT上课记录.xlsx",
       "metrics": {
         "groups_total": 84,
@@ -21131,7 +21186,7 @@
       "section_title": "2026-10-26",
       "week_start": "2026-10-26",
       "week_end": "2026-11-01",
-      "generated_at": "2026-11-02 05:04:10",
+      "generated_at": "2026-11-02 06:10:32",
       "excel_path": "/workspace/tvt/TVT上课记录.xlsx",
       "metrics": {
         "groups_total": 84,
@@ -21140,7 +21195,7 @@
         "completion_rate": 13,
         "abnormal_total": 37,
         "long_term_low_total": 37,
-        "unmatched_total": 233,
+        "unmatched_total": 168,
         "student_teacher_groups": 84
       },
       "group_cards": [
@@ -21397,7 +21452,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1031-学科辅导-01」的可匹配老师「段心荷」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -21461,7 +21516,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1024-学科辅导-01」的可匹配老师「袁斌」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -21492,7 +21547,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，先继续观察后续安排",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1032-陪伴大使-01」的可匹配老师「余凯伦」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -21523,7 +21578,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，先继续观察后续安排",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1027-陪伴大使-01」的可匹配老师「张中辉」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -21554,7 +21609,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，先继续观察后续安排",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1033-陪伴大使-01」的可匹配老师「文辉清」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -21585,7 +21640,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，先继续观察后续安排",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1026-陪伴大使-01」的可匹配老师「王籽寓」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -21649,7 +21704,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，先继续观察后续安排",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1029-陪伴大使-01」的可匹配老师「林思莹」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -21680,7 +21735,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，先继续观察后续安排",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1025-陪伴大使-01」的可匹配老师「刘玉艳」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -21711,7 +21766,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，先继续观察后续安排",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1023-陪伴大使-01」的可匹配老师「周倩怡」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -21808,7 +21863,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1018-学科辅导-01」的可匹配老师「曾泳蓓」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -21872,7 +21927,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1021-学科辅导-01」的可匹配老师「徐敬承」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）；陈祉宇（最近 2026-07-21｜陈祉宇｜待处理｜第三次课）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1021-学科辅导-01」的可匹配老师「徐敬承」匹配的记录；实际出现老师：陈祉宇（最近 2026-07-21｜陈祉宇｜待处理｜第三次课）。请核对当前老师、历史老师或备注中的别名。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -21903,7 +21958,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1015-学科辅导-01」的可匹配老师「孙希瑜」匹配的记录；实际出现老师：王婷（最近 2026-07-11｜王婷｜已上课｜第三次陪伴沟通）；王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1015-学科辅导-01」的可匹配老师「孙希瑜」匹配的记录；实际出现老师：王婷（最近 2026-07-11｜王婷｜已上课｜第三次陪伴沟通）。请核对当前老师、历史老师或备注中的别名。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -22000,7 +22055,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，先继续观察后续安排",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1016-陪伴大使-01」的可匹配老师「关雯」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）；骆思雅（最近 2026-07-05｜骆思雅｜已上课｜南卡扎西）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1016-陪伴大使-01」的可匹配老师「关雯」匹配的记录；实际出现老师：骆思雅（最近 2026-07-05｜骆思雅｜已上课｜南卡扎西）。请核对当前老师、历史老师或备注中的别名。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -22031,7 +22086,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，先继续观察后续安排",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1017-陪伴大使-01」的可匹配老师「李娟」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -22095,7 +22150,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，先继续观察后续安排",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1022-陪伴大使-01」的可匹配老师「周旻」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -22126,7 +22181,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，先继续观察后续安排",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1018-陪伴大使-01」的可匹配老师「王妹」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -22190,7 +22245,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，先继续观察后续安排",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1021-陪伴大使-01」的可匹配老师「胡耀升」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）；陈祉宇（最近 2026-07-21｜陈祉宇｜待处理｜第三次课）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1021-陪伴大使-01」的可匹配老师「胡耀升」匹配的记录；实际出现老师：陈祉宇（最近 2026-07-21｜陈祉宇｜待处理｜第三次课）。请核对当前老师、历史老师或备注中的别名。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -22221,7 +22276,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，先继续观察后续安排",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「1011-陪伴大使-01」的可匹配老师「谭美莹」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -22351,7 +22406,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「李烨-姜禹辰」的可匹配老师「姜禹辰」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -22382,7 +22437,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「李烨-季昕昱」的可匹配老师「季昕昱」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -22448,7 +22503,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「李钰晴-陈奕多」的可匹配老师「陈奕多」匹配的记录；实际出现老师：喻筱轶（最近 2026-10-31｜喻筱轶｜待处理｜数学讲师）；王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「李钰晴-陈奕多」的可匹配老师「陈奕多」匹配的记录；实际出现老师：喻筱轶（最近 2026-10-31｜喻筱轶｜待处理｜数学讲师）。请核对当前老师、历史老师或备注中的别名。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -22479,7 +22534,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「梁钰丽-徐梓媛」的可匹配老师「徐梓媛」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -22510,7 +22565,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「莫晓彤-丁玥」的可匹配老师「丁玥」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -22541,7 +22596,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「莫楠-于牧童」的可匹配老师「于牧童」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -22572,7 +22627,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「莫楠-汪品妤」的可匹配老师「汪品妤」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -22640,7 +22695,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「陈文亮-石霖珈」的可匹配老师「石霖珈」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -22671,7 +22726,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，先继续观察后续安排",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「莫致鸿-余凯伦」的可匹配老师「余凯伦」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel「上课记录」中没有找到该学生的任何记录；请核对是否尚未排课、学生姓名是否一致，或是否需要从后台补抓记录。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -23574,7 +23629,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，建议继续核对排课",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「948-学科辅导-01」的可匹配老师「雷阳」匹配的记录；实际出现老师：张洁（最近 2026-03-22｜张洁｜已上课｜雨桐陪伴）；王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「948-学科辅导-01」的可匹配老师「雷阳」匹配的记录；实际出现老师：张洁（最近 2026-03-22｜张洁｜已上课｜雨桐陪伴）。请核对当前老师、历史老师或备注中的别名。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -24034,7 +24089,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，先继续观察后续安排",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「877-陪伴大使-01」的可匹配老师「刘沙」匹配的记录；实际出现老师：王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）；陈祉宇（最近 2026-05-30｜陈祉宇｜已上课｜教学）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「877-陪伴大使-01」的可匹配老师「刘沙」匹配的记录；实际出现老师：陈祉宇（最近 2026-05-30｜陈祉宇｜已上课｜教学）。请核对当前老师、历史老师或备注中的别名。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -24098,7 +24153,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，先继续观察后续安排",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「811-陪伴大使-01」的可匹配老师「唐鲜红」匹配的记录；实际出现老师：王天勤（最近 2026-08-02｜王天勤｜已上课｜英语辅导8.2）；王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「811-陪伴大使-01」的可匹配老师「唐鲜红」匹配的记录；实际出现老师：王天勤（最近 2026-08-02｜王天勤｜已上课｜英语辅导8.2）。请核对当前老师、历史老师或备注中的别名。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -24129,7 +24184,7 @@
           "consecutive_missed_weeks": 7,
           "long_term_level": "follow",
           "long_term_reason": "当前 Excel 可见窗口内暂无已上课记录，先继续观察后续安排",
-          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「881-陪伴大使-01」的可匹配老师「黄丽华」匹配的记录；实际出现老师：冯宇昕（最近 2026-05-16｜冯宇昕｜已上课｜第三十节课）；王艳茹（最近 2026-10-26｜王艳茹｜待处理｜生成小程序公开信息）。请核对当前老师、历史老师或备注中的别名。",
+          "observe_reason": "Excel 中有该学生记录，但没有与上课组合「881-陪伴大使-01」的可匹配老师「黄丽华」匹配的记录；实际出现老师：冯宇昕（最近 2026-05-16｜冯宇昕｜已上课｜第三十节课）。请核对当前老师、历史老师或备注中的别名。",
           "abnormal_reason": "",
           "match_modes": [],
           "weekly_done": false,
@@ -24624,7 +24679,7 @@
           "reason": "最近一次已上课为 2026-06-12，截至 2026-11-01 已间隔 142 天"
         }
       ],
-      "unmatched_total": 233
+      "unmatched_total": 168
     },
     {
       "title": "TVT 上课情况周报",
